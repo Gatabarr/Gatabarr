@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hi, Im Gatabarr<br>Middle FullStack Coder<br><br>I am currently working on the ArkoneisRP project - Minecraft RolePlay.<br>I am studying frameworks and languages ​​such as C++, Rust, React, C, and NASM (The Netwide Assembler).<br><br>If you'd like to get in touch, I'm on Discord: gatabarr
+Hi, Im Gatabarr<br>Middle FullStack Coder<br><br>I am currently working on the ArkoneisRP project - Minecraft RolePlay.<br><br>If you'd like to get in touch, I'm on Discord: gatabarr
 
 
 ## Socials:
